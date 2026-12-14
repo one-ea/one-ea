@@ -30,7 +30,7 @@
 ### 🛰️ 最近动态
 
 <!-- RECENT:START -->
-- [Monolith](https://github.com/one-ea/Monolith) — ⚡ A premium serverless edge-native blog — Cloudflare Workers + Hono + React + pluggable storage adapters（⭐ 356 · TypeScript · 2026-12-13 更新）
+- [Monolith](https://github.com/one-ea/Monolith) — ⚡ A premium serverless edge-native blog — Cloudflare Workers + Hono + React + pluggable storage adapters（⭐ 357 · TypeScript · 2026-12-14 更新）
 <!-- RECENT:END -->
 
 ### 🐍 贡献贪吃蛇
