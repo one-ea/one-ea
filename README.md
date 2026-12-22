@@ -30,8 +30,8 @@
 ### 🛰️ 最近动态
 
 <!-- RECENT:START -->
-- [Monolith](https://github.com/one-ea/Monolith) — ⚡ A premium serverless edge-native blog — Cloudflare Workers + Hono + React + pluggable storage adapters（⭐ 358 · TypeScript · 2026-12-19 更新）
-- [Tele-Drive](https://github.com/one-ea/Tele-Drive)（2026-12-17 更新）
+- [Monolith](https://github.com/one-ea/Monolith) — ⚡ Edge-native personal blog on Cloudflare Workers, Pages, D1 & R2 — React 19, Hono 5, multi-theme design system, Stele mode, SEO/GEO & MCP（⭐ 359 · TypeScript · 2026-12-22 更新）
+- [Tele-Drive](https://github.com/one-ea/Tele-Drive) — Open-source Windows desktop drive for private Telegram supergroups: verified transfers, sync, optional encryption and WinFsp drive-letter mounting. Rust core + Tauri 2 + TypeScript, GPL-3.0-only.（⭐ 3 · Rust · 2026-12-22 更新）
 <!-- RECENT:END -->
 
 ### 🐍 贡献贪吃蛇
